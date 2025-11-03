@@ -1,0 +1,187 @@
+/* --- Imports and Global Reset --- */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Lato:wght@300;400;700&display=swap');
+
+:root {
+    --dolomites-green: #5B7B6C; 
+    --light-green: #7B9E8C;
+    --dark-footer: #333333;
+}
+
+body {
+    font-family: 'Lato', sans-serif;
+    margin: 0;
+    padding: 0;
+    color: #444; 
+    line-height: 1.6;
+    background-color: #ffffff;
+}
+
+h1, h2, h3 {
+    font-family: 'Playfair Display', serif;
+    font-weight: 700;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* --- Header & Navigation --- */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 15px 20px;
+    /* Adding a light gray border at the top, like in the image */
+    border-top: 5px solid #eaeaea; 
+}
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.5rem;
+    font-weight: 400;
+    color: var(--dolomites-green);
+    letter-spacing: 1px;
+}
+/* You would use an ::before selector here for the actual logo icon */
+
+.nav a:not(.btn-book) {
+    margin-left: 30px;
+    font-size: 0.95rem;
+    text-transform: uppercase;
+    color: #666;
+    padding: 5px 0;
+}
+
+.btn-book {
+    background-color: var(--dolomites-green);
+    color: white !important;
+    padding: 8px 20px;
+    border-radius: 2px;
+    font-weight: 400;
+    margin-left: 30px;
+}
+
+/* --- Hero Section (Image set with the user's biggest link) --- */
+.hero {
+    /* *** USER IMAGE LINK APPLIED HERE *** */
+    background-image: url('https://i.imgur.com/oUHA5Pd.jpeg'); 
+    background-size: cover;
+    background-position: center 35%; /* Adjusted position to better frame the mountains */
+    height: 450px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    /* Light shadow below image to separate it from the white content */
+    box-shadow: 0 4px 6px -6px #777; 
+}
+
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 3.5rem;
+    margin-bottom: 25px;
+    text-shadow: 0 2px 4px rgba(0,0,0,0.5);
+}
+
+.btn-offers {
+    background-color: var(--light-green); 
+    padding: 12px 40px;
+    border-radius: 0;
+    text-transform: uppercase;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+/* --- Experience Section --- */
+.experience-section {
+    max-width: 700px; /* Made the text block narrower */
+    margin: 60px auto 40px auto;
+    text-align: center;
+    padding: 0 20px;
+}
+
+.experience-section h2 {
+    font-size: 1.1rem;
+    text-transform: uppercase;
+    color: #555;
+    letter-spacing: 3px; /* Wider spacing */
+    margin-bottom: 30px;
+}
+
+.intro-text {
+    font-size: 1rem;
+    color: #666;
+    line-height: 1.8;
+}
+
+/* --- Features Section (Rooms & Gastronomy) --- */
+.features-section {
+    display: flex;
+    justify-content: center;
+    gap: 80px; /* Increased gap to match the visual spacing */
+    padding: 0 5%;
+    margin-bottom: 80px;
+    text-align: center;
+}
+
+.feature-card {
+    max-width: 350px; 
+}
+
+.feature-card img {
+    width: 100%;
+    /* Forced height and object-fit to ensure images look uniform like in the design */
+    height: 250px; 
+    object-fit: cover;
+    display: block;
+    margin-bottom: 20px;
+}
+
+.feature-card h3 {
+    font-size: 1.1rem;
+    text-transform: uppercase;
+    color: var(--dolomites-green);
+    letter-spacing: 1px;
+    margin-bottom: 10px;
+}
+
+.feature-card p {
+    color: #888;
+    font-size: 0.95rem;
+    margin-bottom: 15px;
+}
+
+.learn-more {
+    color: var(--light-green);
+    font-weight: 400;
+    font-size: 0.9rem;
+}
+
+/* --- Footer --- */
+.footer {
+    background-color: var(--dark-footer);
+    color: #aaa;
+    text-align: center;
+    padding: 30px 0;
+    font-size: 0.8rem;
+}
+
+.social-links {
+    margin-bottom: 15px;
+}
+
+.social-links a {
+    /* Using generic font icons/text. Real icons would require a library like FontAwesome */
+    color: #777; 
+    font-size: 1rem;
+    margin: 0 10px;
+}
+
+.contact-info p {
+    margin: 3px 0;
+    font-weight: 300;
+}
